@@ -30,7 +30,7 @@ y repositorio en GitHub con al menos 10 commits.
 | Configurar settings.py base | Dev | ✅ | 0.5 h |
 | Crear vista de bienvenida | Dev | ✅ | 0.3 h |
 | product_backlog.md + sprint0_planning.md | Dev | ✅ | 0.5 h |
-| Primer commit en GitHub | Dev | ⏳ | 0.3 h |
+| Primer commit en GitHub | Dev | ✅ | 0.3 h |
 
 ## Criterios de aceptación del Sprint 0
 - python manage.py check → 0 issues

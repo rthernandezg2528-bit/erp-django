@@ -3,7 +3,7 @@
 
 ## Roles del equipo
 - **Product Owner:** MC. Román Fernando López González
-- **Scrum Master / Equipo:** [Tu nombre]
+- **Scrum Master / Equipo:** rey tadeo hernandez gonzalez
 
 ## Backlog completo (extracto W01–W06)
 
