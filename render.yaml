@@ -1,0 +1,41 @@
+# render.yaml
+# Documentación: https://render.com/docs/infrastructure-as-code
+
+services:
+  - type: web
+    name: rey tadeo erp-django-utec
+    env: python
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: |
+      pip install -r requirements.txt
+      python manage.py collectstatic --no-input
+      python manage.py migrate
+      python manage.py createsuperuser --noinput || true
+    startCommand: gunicorn core.wsgi --workers 2 --timeout 120 --log-file -
+    healthCheckPath: /
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: core.settings_prod
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: erp-django-db
+          property: connectionString
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: DJANGO_SUPERUSER_USERNAME
+        value: tade
+      - key: DJANGO_SUPERUSER_EMAIL
+        value: rt.hernandezg.2528@cbtis198.edu.mx
+      - key: DJANGO_SUPERUSER_PASSWORD
+        sync: false 
+
+databases:
+  - name: erp-django-db
+    databaseName: erp_db
+    user: erp_user
+    plan: free
+    region: oregon

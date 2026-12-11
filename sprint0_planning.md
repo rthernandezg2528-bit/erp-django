@@ -51,4 +51,4 @@ y repositorio en GitHub con al menos 10 commits.
 | Crear core/settings_prod.py borrador | ✅ |
 | Actualizar requirements.txt (gunicorn, psycopg2) | ✅ |
 | Crear tests/test_w02_mvt.py — 13 tests OK | ✅ |
-| HU-E1-03 Repositorio GitHub: avance W02 commiteado | ✅ |
+| HU-E1-03 Repositorio GitHub: avance W02 commiteado | ✅ |git add .
